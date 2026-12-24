@@ -1,0 +1,33 @@
+# Rust
+/target/
+core/target/
+Cargo.lock
+
+# C++ / CMake
+.cxx/
+build/
+
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+captures/
+
+# Test Audio
+*.wav
+*.flac
+*.mp3
+*.aac
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
